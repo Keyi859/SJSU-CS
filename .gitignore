@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Java build / docs
+JavaDocs/
+*.html
+*.class
+*.jar
+*.log
+bin/
+out/
+target/
+
+# Local JDK
+oracleJdk-25.jdk/
